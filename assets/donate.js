@@ -17,8 +17,8 @@
     var track = document.querySelector('.footer__top a[href="track-order.html"]');
     if (track && !document.querySelector('.footer__top [data-donate]')) {
       var last = track;
-      if (ok(once)) { var a1 = link('', once, '<span>\u2665 Support us</span><i>\u2197</i>'); last.insertAdjacentElement('afterend', a1); last = a1; }
-      if (ok(monthly)) last.insertAdjacentElement('afterend', link('', monthly, '<span>\u2665 Support monthly</span><i>\u2197</i>'));
+      if (ok(once)) { var a1 = link('', once, '<span>\u2665 Support us</span><i>\u2192</i>'); last.insertAdjacentElement('afterend', a1); last = a1; }
+      if (ok(monthly)) last.insertAdjacentElement('afterend', link('', monthly, '<span>\u2665 Monthly</span><i>\u2192</i>'));
     }
     var socials = document.querySelector('.newsletter__socials');
     if (socials && !socials.querySelector('[data-donate]')) {
