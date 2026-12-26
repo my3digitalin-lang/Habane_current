@@ -163,7 +163,7 @@ function toast(message){const el=$('[data-toast]');el.textContent=message;el.cla
 
 if($$('[data-footer-time]').length){
   const updateFooterTime=()=>{
-    const text=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit'});
+    const text=new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'Europe/Berlin'});
     $$('[data-footer-time]').forEach(el=>el.textContent=text);
   };
   updateFooterTime();

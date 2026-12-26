@@ -2795,18 +2795,6 @@ if (window.Lenis && !matchMedia('(prefers-reduced-motion: reduce)').matches && !
   counters.forEach(el => observer.observe(el));
 })();
 
-// ── FOOTER LIVE TIME ──
-(function() {
-  const el = document.querySelector('[data-footer-time]');
-  if (!el) return;
-  function tick() {
-    const now = new Date();
-    el.textContent = now.toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/Berlin' }) + ' CET';
-  }
-  tick();
-  setInterval(tick, 1000);
-})();
-
 // ── GALLERY FILTER (Fixed .arc-cell query) ──
 (function() {
   const filters = document.querySelectorAll('.gallery__filter');
